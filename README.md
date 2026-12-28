@@ -1,7 +1,7 @@
 
 <h1 align="center">Heba Adel Ali</h1>
 
-<h3 align="center">AI Engineer | Machine Learning | Generative AI | Agentic AI</h3>
+<h3 align="center">AI Engineer | Machine Learning | Generative AI </h3>
 
 ## About Me
 
@@ -42,6 +42,7 @@ I aim to develop efficient and reliable AI systems that solve real-world problem
 - **Tools:** Jupyter Notebook, Google Colab, MLflow, Hugging Face, Docker, Linux  
 - **Version Control:** Git, GitHub
 
+---
 
 ## Projects
 
