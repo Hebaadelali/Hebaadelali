@@ -1,57 +1,47 @@
-# Heba Adel Ali
 
-### AI Engineer | Machine Learning | Generative AI | Agentic AI
+<h1 align="center">Heba Adel Ali</h1>
+
+<h3 align="center">AI Engineer | Machine Learning | Generative AI | Agentic AI</h3>
 
 ## About Me
 
-AI Engineer with a background in Machine Learning, Deep Learning, and Data Science.
+I am an AI Engineer with a background in Machine Learning, Deep Learning, and Data Science.  
+I have hands-on experience in Python-based AI development, model training, evaluation, and performance benchmarking.
 
-I have hands-on experience in Python-based AI development, model training, evaluation, and performance benchmarking. My work includes LLM inference optimization, RAG-based applications, multi-agent systems, and Computer Vision.
-
-I am interested in building reliable AI solutions through experimentation, performance optimization, and practical applications of AI technologies.
+My work includes LLM inference optimization, RAG-based systems, multi-agent architectures, and Computer Vision.  
+I am interested in building reliable AI solutions through experimentation, performance evaluation, and practical applications of AI.
 
 ---
 
 ## Interests
 
-- Machine Learning & Deep Learning
-- Data Science & Data Analysis
-- Computer Vision
-- Natural Language Processing
-- Generative AI & Large Language Models (LLMs)
-- Retrieval-Augmented Generation (RAG)
-- Agentic AI & Multi-Agent Systems
-- LLM Inference Optimization
-- Model Evaluation & Performance Benchmarking
-- AI System Development
+- Machine Learning & AI  
+- Deep Learning  
+- Data Analysis & Visualization  
+- Computer Vision  
+- Natural Language Processing  
+- Generative AI & LLMs  
+- RAG & Agentic AI  
+- Multi-Agent Systems  
+- LLM Inference Optimization  
+- Model Evaluation & Performance Benchmarking  
+- Building real-world AI solutions  
+
+I aim to develop efficient and reliable AI systems that solve real-world problems.
 
 ---
 
 ## Technologies & Tools
 
-- **Languages:** Python, SQL, C/C++, Java
-- **Libraries & Frameworks:** NumPy, Pandas, Scikit-learn, TensorFlow, PyTorch, OpenCV, YOLO, Streamlit, Pydantic
-- **Generative AI:** LLMs, RAG, Embeddings, Vector Databases, Prompt Engineering, Fine-Tuning, Agentic AI, Multi-Agent Systems
-- **Machine Learning:** Model Training, Model Evaluation, Classification Metrics, Performance Benchmarking
-- **Visualization:** Matplotlib, Seaborn
-- **Databases:** PostgreSQL, MySQL
-- **Tools & Platforms:** Hugging Face, MLflow, Docker, Linux, Jupyter Notebook, Google Colab
+- **Languages:** Python, SQL, C++, Java  
+- **Libraries & Frameworks:** NumPy, Pandas, Scikit-learn, TensorFlow, PyTorch, OpenCV, YOLO, Streamlit, Pydantic  
+- **AI & GenAI:** LLMs, RAG, Embeddings, Vector Databases, Fine-Tuning, Prompt Engineering, Agentic AI, Multi-Agent Systems  
+- **Machine Learning:** Model Training, Model Evaluation, Performance Benchmarking, Classification Metrics  
+- **Visualization:** Matplotlib, Seaborn  
+- **Databases:** PostgreSQL, MySQL  
+- **Tools:** Jupyter Notebook, Google Colab, MLflow, Hugging Face, Docker, Linux  
 - **Version Control:** Git, GitHub
 
----
-
-## Areas of Expertise
-
-- Machine Learning & Deep Learning
-- Neural Networks & Transformers
-- Computer Vision (Object Detection & Image Classification)
-- Natural Language Processing
-- LLM Applications & Inference Optimization
-- Retrieval-Augmented Generation (RAG)
-- Agentic AI & Multi-Agent Architectures
-- Model Evaluation & Performance Optimization
-
----
 
 ## Projects
 
@@ -80,26 +70,38 @@ I am interested in building reliable AI solutions through experimentation, perfo
 - Collaborated on an end-to-end data and AI solution using Azure SQL, Power BI, and a deployed ML prediction application.
 - Focused on SQL development, queries, and views for inventory tracking, discount analysis, and trend monitoring.
 
+
+## Areas of Expertise
+
+- Machine Learning  
+- Deep Learning & Neural Networks  
+- Computer Vision (Image Classification, Object Detection)  
+- Natural Language Processing  
+- Generative AI & LLM Applications  
+- Retrieval-Augmented Generation (RAG)  
+- Agentic AI & Multi-Agent Architectures  
+- LLM Inference Optimization  
+- Model Evaluation & Performance Optimization  
+
+## Current Focus
+
+- Generative AI & LLMs  
+- Retrieval-Augmented Generation (RAG)  
+- Agentic AI & Multi-Agent Systems  
+- LLM Inference Optimization  
+- Advanced Computer Vision  
+- Model Evaluation & Performance Benchmarking  
+- Building Reliable AI Systems  
+
 ---
 
-## Experience & Programs
+I’m open to collaboration on AI, Machine Learning, Generative AI, and Open Source projects.
 
-- **Qubeterra AI NextGen Fellowship:** Completed an intensive 5-week program focused on AI Agents and Applied LLMs.
-- **Qubeterra AI NextGen Ambassadors Program:** Selected based on performance, commitment, and active engagement.
-- **NTI HireReady Program:** Agentic AI Trainee.
-- **Digital Egypt Pioneers Initiative (DEPI):** AI & Data Science Track.
-- **NTI & ITIDA:** Machine Learning Training Program (120 Hours).
-- **EYouth:** Data Analytics Bootcamp & Competition.
+## Reach me at
 
----
-
-I’m open to collaboration on AI, Generative AI, Machine Learning, and Open Source projects.
-
-## Reach Me
-
-- **LinkedIn:** https://www.linkedin.com/in/heba-adel-ali
-- **GitHub:** https://github.com/Hebaadelali
-- **Kaggle:** https://www.kaggle.com/hebaadelali
-- **Email:** Hebadepiii@gmail.com
+- LinkedIn: [linkedin.com/in/heba-adel-ali](https://www.linkedin.com/in/heba-adel-ali)  
+- GitHub: [github.com/Hebaadelali](https://github.com/Hebaadelali)  
+- Kaggle: [kaggle.com/hebaadelali](https://www.kaggle.com/hebaadelali)  
+- Email: [Hebadepiii@gmail.com](mailto:Hebadepiii@gmail.com)  
 
 ---
