@@ -59,8 +59,8 @@ I am interested in building reliable AI solutions through experimentation, perfo
 - Developed an LLM-powered coding agent that analyzes software requests, decomposes them into tasks, and dynamically generates specialized subagents.
 - Implemented DAG-based orchestration, dependency management, parallel execution, retries, code verification, and iterative replanning.
 
-### LLM Inference Sprint – NTI Program 🏆
-**1st Place**
+### LLM Inference Sprint – NTI Program 
+**1st Place 🏆**
 - Achieved 3,851.8 tokens/sec throughput with a 0.818 Token F1 score.
 - Optimized Qwen2.5-1.5B-Instruct inference using vLLM, GPTQ-Int8 quantization, and dual-GPU execution on NVIDIA T4 GPUs.
 - Benchmarked inference configurations using the official competition evaluation harness.
