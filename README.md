@@ -1,7 +1,7 @@
 
 <h1 align="center">Heba Adel Ali</h1>
 
-<h3 align="center">AI Engineer | Machine Learning | Generative AI </h3>
+<h3 align="center">Data Science & AI | Machine Learning | Generative AI </h3>
 
 ## About Me
 
